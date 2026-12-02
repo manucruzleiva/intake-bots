@@ -1,0 +1,16 @@
+{
+  "advisorModel": "opus",
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write|MultiEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "if command -v python3 >/dev/null 2>&1; then exec python3 \"$CLAUDE_PROJECT_DIR/tools/no_comments.py\" --hook; else exec python \"$CLAUDE_PROJECT_DIR/tools/no_comments.py\" --hook; fi"
+          }
+        ]
+      }
+    ]
+  }
+}
