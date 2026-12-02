@@ -15,7 +15,8 @@ Diseño (OK de Manu) → ticket `diseño-ok` → desarrollo → build conjunto �
 2. Test escrito, no corrido (los tickets no compilan ni testean; todo se corre en la QA previa al publish). Tests solo se agregan, nunca se debilitan.
 3. Docs: PR de mod-wiki enlazado (`Docs: mod-wiki#N`) o `Docs: no aplica — <razón>`. CHANGELOG `[Unreleased]`.
 4. Versión subida.
-5. Todo feature se apaga por comando y setting (default on). UI con el look de Cobblemon.
+5. Knobs: todo feature trae los knobs de su diseño, con setting y comando `/<mod> config <clave> <valor>`. Binario on/off (default on) y enteros de fuerza (mín–máx) o de probabilidad (0–100 %). Ningún número de balance queda fijo en el código. Los defaults y rangos son los del diseño aprobado; fuera de rango se recorta y se avisa en el log. Cada knob tiene fila de test (default; off; mín y máx) y está en la página de configuración de la wiki.
+6. UI con el look de Cobblemon.
 
 ## Advisor
 Consultá al advisor antes de abrir el PR y cuando algo falla dos veces.
