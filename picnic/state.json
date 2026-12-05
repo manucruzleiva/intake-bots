@@ -57,12 +57,15 @@
       "awaitingReply": true,
       "closedAs": "completed",
       "closedAnnounced": true,
-      "archived": false,
+      "archived": true,
       "releaseAnnounced": "v6.0.0",
       "survey": {
         "message": "1578797782087762033",
         "version": "6.0.0",
-        "owner": "129266680810438656"
+        "owner": "129266680810438656",
+        "vote": "yes",
+        "at": "2026-12-05T17:46:51.969Z",
+        "done": true
       }
     }
   },
