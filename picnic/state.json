@@ -57,14 +57,20 @@
       "awaitingReply": true,
       "closedAs": "completed",
       "closedAnnounced": true,
-      "archived": true
+      "archived": false,
+      "releaseAnnounced": "v6.0.0",
+      "survey": {
+        "message": "1578797782087762033",
+        "version": "6.0.0",
+        "owner": "129266680810438656"
+      }
     }
   },
-  "lastRelease": "v5.0.0",
+  "lastRelease": "v6.0.0",
   "repliesSince": "2026-12-04T14:30:35Z",
   "voice": {
     "fixed.bug": 2,
-    "release": 2,
+    "release": 3,
     "filed.idea": 1,
     "fixed.idea": 1,
     "filed.bug": 1
