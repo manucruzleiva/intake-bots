@@ -23,7 +23,8 @@
     "1566892887138898000",
     "1570805026291720405",
     "1570804587244556409",
-    "1571629571726643302"
+    "1571629571726643302",
+    "1579181385988571156"
   ],
   "tracked": {
     "1529197739659890849": {
@@ -191,6 +192,12 @@
       "closedAs": "completed",
       "closedAnnounced": true,
       "archived": true
+    },
+    "1579181385988571156": {
+      "issue": 738,
+      "kind": "bug",
+      "lastMsg": "1579181385988571156",
+      "awaitingReply": true
     }
   },
   "lastRelease": "v2.0.0-beta.2",
@@ -202,7 +209,7 @@
     "fixed.feedback": 4,
     "fixed.crash": 1,
     "filed.idea": 1,
-    "filed.bug": 2,
+    "filed.bug": 3,
     "fixed.bug": 2,
     "fixed.idea": 1
   }

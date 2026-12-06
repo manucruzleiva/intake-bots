@@ -75,11 +75,11 @@
     "bugCatcher": true
   },
   "comicfox": {
-    "count": 3,
+    "count": 4,
     "kinds": {
       "feedback": 1,
       "idea": 1,
-      "bug": 1
+      "bug": 2
     },
     "id": "422064074566795264",
     "bugCatcher": true
