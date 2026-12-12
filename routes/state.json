@@ -197,11 +197,14 @@
       "issue": 738,
       "kind": "bug",
       "lastMsg": "1580416936964268167",
-      "awaitingReply": true
+      "awaitingReply": true,
+      "closedAs": "completed",
+      "closedAnnounced": true,
+      "archived": true
     }
   },
   "lastRelease": "v2.0.0-beta.2",
-  "repliesSince": "2026-12-12T10:03:14Z",
+  "repliesSince": "2026-12-12T11:22:07Z",
   "voice": {
     "filed.feedback": 1,
     "filed.crash": 1,
@@ -210,7 +213,7 @@
     "fixed.crash": 1,
     "filed.idea": 1,
     "filed.bug": 3,
-    "fixed.bug": 2,
+    "fixed.bug": 3,
     "fixed.idea": 1
   }
 }
