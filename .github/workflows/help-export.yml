@@ -12,6 +12,12 @@ on:
       days:
         description: "Days of history (0 = all)"
         default: "0"
+      channels:
+        description: "Text channels, comma separated"
+        default: "help"
+      forums:
+        description: "Forums whose threads are exported, comma separated"
+        default: ""
 
 permissions:
   contents: read
@@ -28,7 +34,7 @@ jobs:
         env:
           DISCORD_TOKEN: ${{ secrets.DISCORD_TOKEN }}
           DISCORD_GUILD_ID: ${{ vars.DISCORD_GUILD_ID }}
-        run: node lib/help-export.mjs --days "${{ inputs.days }}"
+        run: node lib/help-export.mjs --days "${{ inputs.days }}" --channels "${{ inputs.channels }}" --forums "${{ inputs.forums }}" --print
       - uses: actions/upload-artifact@v5
         with:
           name: help-export
