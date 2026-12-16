@@ -73,13 +73,16 @@
       "issue": 233,
       "kind": "bug",
       "lastMsg": "1578938890381828097",
-      "firstReplyAt": "2026-12-16T07:33:20Z"
+      "firstReplyAt": "2026-12-16T07:33:20Z",
+      "closedAs": "completed",
+      "closedAnnounced": true,
+      "archived": true
     }
   },
   "lastRelease": "v6.0.0",
-  "repliesSince": "2026-12-16T07:33:20Z",
+  "repliesSince": "2026-12-16T07:47:35Z",
   "voice": {
-    "fixed.bug": 2,
+    "fixed.bug": 3,
     "release": 3,
     "filed.idea": 1,
     "fixed.idea": 1,
