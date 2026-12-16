@@ -22,7 +22,8 @@
       "awaitingReply": true,
       "closedAs": "completed",
       "closedAnnounced": true,
-      "archived": true
+      "archived": true,
+      "releaseAnnounced": "v2.4.10"
     },
     "1569993738749616148": {
       "issue": 162,
@@ -44,10 +45,16 @@
       "firstReplyAt": "2026-11-11T18:01:12Z",
       "closedAs": "completed",
       "closedAnnounced": true,
-      "archived": true
+      "archived": false,
+      "releaseAnnounced": "v2.4.10",
+      "survey": {
+        "message": "1582799698102722676",
+        "version": "2.4.10",
+        "owner": "510645915175092236"
+      }
     }
   },
-  "lastRelease": "v2.0.0",
+  "lastRelease": "v2.4.10",
   "repliesSince": "2026-12-16T07:18:02Z",
   "voice": {
     "filed.bug": 2,
@@ -55,6 +62,7 @@
     "filed.idea": 2,
     "fixed.idea": 1,
     "ask": 1,
-    "notPlanned": 1
+    "notPlanned": 1,
+    "release": 2
   }
 }
