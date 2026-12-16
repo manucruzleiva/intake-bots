@@ -12,7 +12,8 @@
       "awaitingReply": true,
       "closedAs": "completed",
       "closedAnnounced": true,
-      "archived": true
+      "archived": true,
+      "releaseAnnounced": "v4.6.41"
     },
     "1566105176643993630": {
       "issue": 258,
@@ -21,7 +22,8 @@
       "awaitingReply": true,
       "closedAs": "completed",
       "closedAnnounced": true,
-      "archived": true
+      "archived": true,
+      "releaseAnnounced": "v4.6.41"
     },
     "1566480040114257960": {
       "issue": 259,
@@ -30,13 +32,15 @@
       "awaitingReply": true,
       "closedAs": "completed",
       "closedAnnounced": true,
-      "archived": true
+      "archived": true,
+      "releaseAnnounced": "v4.6.41"
     }
   },
-  "lastRelease": "v4.0.0",
-  "repliesSince": "2026-12-16T07:33:20Z",
+  "lastRelease": "v4.6.41",
+  "repliesSince": "2026-12-16T16:32:10Z",
   "voice": {
     "filed.feedback": 3,
-    "fixed.feedback": 3
+    "fixed.feedback": 3,
+    "release": 3
   }
 }
