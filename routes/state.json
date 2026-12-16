@@ -189,12 +189,15 @@
       "firstReplyAt": "2026-11-14T16:37:17Z",
       "closedAs": "completed",
       "closedAnnounced": true,
-      "archived": false,
+      "archived": true,
       "releaseAnnounced": "v2.0.255",
       "survey": {
         "message": "1582799677135261839",
         "version": "2.0.255",
-        "owner": "422064074566795264"
+        "owner": "422064074566795264",
+        "vote": "yes",
+        "at": "2026-12-16T19:24:10.495Z",
+        "done": true
       }
     },
     "1571629571726643302": {
