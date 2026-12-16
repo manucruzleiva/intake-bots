@@ -158,8 +158,11 @@
     "announce": {
       "content": "# ⚔️✨ Cobblemon Action Combat v{version} is here! ✨",
       "links": {
+        "modrinth": "https://modrinth.com/mod/wRonREVN",
+        "wiki": "https://manucruzleiva.github.io/mod-wiki/action-combat/",
         "sponsor": "https://github.com/sponsors/manucruzleiva"
       },
+      "underReview": ["modrinth"],
       "color": 10233776,
       "footer": "Grow in the middle of the fight. ⚔️"
     }
@@ -172,7 +175,21 @@
     "ua": "cobblemon-pokegyms-intake (+https://github.com/manucruzleiva/intake-bots)",
     "gate": "enabled-var",
     "repo": "manucruzleiva/cobblemon-pokegyms",
-    "emoji": "🏟️"
+    "emoji": "🏟️",
+    "announce": {
+      "content": "# 🏟️✨ Cobblemon PokeGyms v{version} is here! ✨",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/lZ4ZXn6T",
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/cobblemon-pokegyms",
+        "wiki": "https://manucruzleiva.github.io/mod-wiki/pokegyms/",
+        "sponsor": "https://github.com/sponsors/manucruzleiva"
+      },
+      "color": 16361509,
+      "footer": "See you at the gym! 🏅",
+      "underReview": [
+        "modrinth"
+      ]
+    }
   },
   {
     "dir": "poketrades",
@@ -182,7 +199,21 @@
     "ua": "cobblemon-poketrades-intake (+https://github.com/manucruzleiva/intake-bots)",
     "gate": "enabled-var",
     "repo": "manucruzleiva/cobblemon-poketrades",
-    "emoji": "🔄"
+    "emoji": "🔄",
+    "announce": {
+      "content": "# 🔄✨ Cobblemon PokeTrades v{version} is here! ✨",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/RH30t2KE",
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/cobblemon-poketrades",
+        "wiki": "https://manucruzleiva.github.io/mod-wiki/poketrades/",
+        "sponsor": "https://github.com/sponsors/manucruzleiva"
+      },
+      "color": 35195,
+      "footer": "Happy trading! 🤝",
+      "underReview": [
+        "modrinth"
+      ]
+    }
   },
   {
     "dir": "defeated-catch-chance",
@@ -191,7 +222,21 @@
     "tag": "Defeated Catch",
     "ua": "cobblemon-defeated-catch-chance-intake (+https://github.com/manucruzleiva/intake-bots)",
     "repo": "manucruzleiva/cobblemon-defeated-catch-chance",
-    "emoji": "💫"
+    "emoji": "💫",
+    "announce": {
+      "content": "# 💫✨ Cobblemon Defeated Catch Chance v{version} is here! ✨",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/QiiRCwSd",
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/cobblemon-defeated-catch-chance",
+        "wiki": "https://manucruzleiva.github.io/mod-wiki/defeated-catch-chance/",
+        "sponsor": "https://github.com/sponsors/manucruzleiva"
+      },
+      "color": 9315498,
+      "footer": "Beat it, then catch it. 💫",
+      "underReview": [
+        "modrinth"
+      ]
+    }
   },
   {
     "dir": "trainers-satchel",
@@ -200,7 +245,21 @@
     "tag": "Trainer's Satchel",
     "ua": "cobblemon-trainers-satchel-intake (+https://github.com/manucruzleiva/intake-bots)",
     "repo": "manucruzleiva/cobblemon-trainers-satchel",
-    "emoji": "🎒"
+    "emoji": "🎒",
+    "announce": {
+      "content": "# 🎒✨ Cobblemon Trainer's Satchel v{version} is here! ✨",
+      "links": {
+        "modrinth": "https://modrinth.com/mod/DUFFNzVu",
+        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/cobblemon-trainers-satchel",
+        "wiki": "https://manucruzleiva.github.io/mod-wiki/trainers-satchel/",
+        "sponsor": "https://github.com/sponsors/manucruzleiva"
+      },
+      "color": 9268835,
+      "footer": "Pack light, pack smart! 🎒",
+      "underReview": [
+        "modrinth"
+      ]
+    }
   },
   {
     "dir": "cobblemon-modpack",
@@ -209,7 +268,19 @@
     "tag": "Modpack",
     "ua": "cobblemon-modpack-intake (+https://github.com/manucruzleiva/intake-bots)",
     "repo": "manucruzleiva/cobblemon-modpack",
-    "emoji": "📦"
+    "emoji": "📦",
+    "announce": {
+      "content": "# 📦✨ Shiero's Cobblemon Pack v{version} is here! ✨",
+      "links": {
+        "modrinth": "https://modrinth.com/modpack/mfyFKcup",
+        "sponsor": "https://github.com/sponsors/manucruzleiva"
+      },
+      "color": 15022389,
+      "footer": "Your Pokémon journey starts here! 📦",
+      "underReview": [
+        "modrinth"
+      ]
+    }
   },
   {
     "dir": "tcgkb",
