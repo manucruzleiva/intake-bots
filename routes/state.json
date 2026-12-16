@@ -164,7 +164,13 @@
       "firstReplyAt": "2026-11-04T22:28:02Z",
       "closedAs": "completed",
       "closedAnnounced": true,
-      "archived": true
+      "archived": false,
+      "releaseAnnounced": "v2.0.255",
+      "survey": {
+        "message": "1582799667744350324",
+        "version": "2.0.255",
+        "owner": "1087744158892044368"
+      }
     },
     "1570805026291720405": {
       "issue": 564,
@@ -173,7 +179,8 @@
       "firstReplyAt": "2026-11-14T21:07:46Z",
       "closedAs": "completed",
       "closedAnnounced": true,
-      "archived": true
+      "archived": true,
+      "releaseAnnounced": "v2.0.255"
     },
     "1570804587244556409": {
       "issue": 565,
@@ -182,7 +189,13 @@
       "firstReplyAt": "2026-11-14T16:37:17Z",
       "closedAs": "completed",
       "closedAnnounced": true,
-      "archived": true
+      "archived": false,
+      "releaseAnnounced": "v2.0.255",
+      "survey": {
+        "message": "1582799677135261839",
+        "version": "2.0.255",
+        "owner": "422064074566795264"
+      }
     },
     "1571629571726643302": {
       "issue": 615,
@@ -191,7 +204,13 @@
       "firstReplyAt": "2026-11-21T14:09:21Z",
       "closedAs": "completed",
       "closedAnnounced": true,
-      "archived": true
+      "archived": false,
+      "releaseAnnounced": "v2.0.255",
+      "survey": {
+        "message": "1582799679475945477",
+        "version": "2.0.255",
+        "owner": "725341729225703505"
+      }
     },
     "1579181385988571156": {
       "issue": 738,
@@ -200,11 +219,17 @@
       "awaitingReply": true,
       "closedAs": "completed",
       "closedAnnounced": true,
-      "archived": true
+      "archived": false,
+      "releaseAnnounced": "v2.0.255",
+      "survey": {
+        "message": "1582799687432409138",
+        "version": "2.0.255",
+        "owner": "422064074566795264"
+      }
     }
   },
-  "lastRelease": "v2.0.0-beta.2",
-  "repliesSince": "2026-12-16T07:33:21Z",
+  "lastRelease": "v2.0.255",
+  "repliesSince": "2026-12-16T16:32:09Z",
   "voice": {
     "filed.feedback": 1,
     "filed.crash": 1,
@@ -214,6 +239,7 @@
     "filed.idea": 1,
     "filed.bug": 3,
     "fixed.bug": 3,
-    "fixed.idea": 1
+    "fixed.idea": 1,
+    "release": 5
   }
 }
