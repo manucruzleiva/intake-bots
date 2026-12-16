@@ -27,12 +27,14 @@
       "closeAttempts": 3,
       "closedAnnounced": true,
       "archiveAttempts": 3,
-      "archived": true
+      "archived": true,
+      "releaseAnnounced": "gone: v1.5.98"
     }
   },
-  "lastRelease": "v1.5.38",
+  "lastRelease": "v1.5.98",
   "repliesSince": "2026-12-02T14:07:46Z",
   "voice": {
-    "fixed.idea": 3
+    "fixed.idea": 3,
+    "release": 1
   }
 }
