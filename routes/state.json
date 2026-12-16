@@ -218,7 +218,7 @@
     "1579181385988571156": {
       "issue": 738,
       "kind": "bug",
-      "lastMsg": "1582799687432409138",
+      "lastMsg": "1582849018579386581",
       "awaitingReply": true,
       "closedAs": "completed",
       "closedAnnounced": true,
@@ -238,7 +238,7 @@
     }
   },
   "lastRelease": "v2.0.255",
-  "repliesSince": "2026-12-16T19:38:23Z",
+  "repliesSince": "2026-12-16T19:56:53Z",
   "voice": {
     "filed.feedback": 1,
     "filed.crash": 1,
