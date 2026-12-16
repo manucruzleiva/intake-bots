@@ -227,7 +227,13 @@
       "survey": {
         "message": "1582799687432409138",
         "version": "2.0.255",
-        "owner": "422064074566795264"
+        "owner": "422064074566795264",
+        "vote": "no",
+        "at": "2026-12-16T19:56:52.218Z",
+        "labeled": true,
+        "commented": true,
+        "asked": true,
+        "done": true
       }
     }
   },
@@ -243,6 +249,7 @@
     "filed.bug": 3,
     "fixed.bug": 3,
     "fixed.idea": 1,
-    "release": 5
+    "release": 5,
+    "surveyAsk": 1
   }
 }
