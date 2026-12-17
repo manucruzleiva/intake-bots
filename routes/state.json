@@ -219,7 +219,6 @@
       "issue": 738,
       "kind": "bug",
       "lastMsg": "1582849018579386581",
-      "awaitingReply": true,
       "closedAs": "completed",
       "closedAnnounced": true,
       "archived": false,
@@ -234,11 +233,12 @@
         "commented": true,
         "asked": true,
         "done": true
-      }
+      },
+      "firstReplyAt": "2026-12-17T04:45:30Z"
     }
   },
   "lastRelease": "v2.0.255",
-  "repliesSince": "2026-12-16T19:56:53Z",
+  "repliesSince": "2026-12-17T04:45:30Z",
   "voice": {
     "filed.feedback": 1,
     "filed.crash": 1,
