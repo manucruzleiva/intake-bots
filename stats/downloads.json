@@ -1657,5 +1657,15 @@
 {"at":"2026-12-22T09:30:11.449Z","mod":"poketrades","modrinth":2,"curseforge":82},
 {"at":"2026-12-22T09:30:11.449Z","mod":"defeated-catch-chance","modrinth":4,"curseforge":110},
 {"at":"2026-12-22T09:30:11.449Z","mod":"trainers-satchel","modrinth":2,"curseforge":70},
-{"at":"2026-12-22T09:30:11.449Z","mod":"cobblemon-modpack","modrinth":4,"curseforge":null}
+{"at":"2026-12-22T09:30:11.449Z","mod":"cobblemon-modpack","modrinth":4,"curseforge":null},
+{"at":"2026-12-22T17:10:45.668Z","mod":"routes","modrinth":7156,"curseforge":5366},
+{"at":"2026-12-22T17:10:45.668Z","mod":"picnic","modrinth":29705,"curseforge":50039},
+{"at":"2026-12-22T17:10:45.668Z","mod":"cobblemon-hms","modrinth":1692,"curseforge":1040},
+{"at":"2026-12-22T17:10:45.668Z","mod":"nuzlocke","modrinth":663,"curseforge":1161},
+{"at":"2026-12-22T17:10:45.668Z","mod":"raid-icons","modrinth":1204,"curseforge":3628},
+{"at":"2026-12-22T17:10:45.668Z","mod":"mid-battle-exp","modrinth":8,"curseforge":1070},
+{"at":"2026-12-22T17:10:45.668Z","mod":"tree-carve","modrinth":24,"curseforge":538},
+{"at":"2026-12-22T17:10:45.668Z","mod":"pokegyms","modrinth":3,"curseforge":110},
+{"at":"2026-12-22T17:10:45.668Z","mod":"defeated-catch-chance","modrinth":4,"curseforge":119},
+{"at":"2026-12-22T17:10:45.668Z","mod":"trainers-satchel","modrinth":2,"curseforge":72}
 ]
