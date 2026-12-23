@@ -37,7 +37,7 @@
     "1570045700794749078": {
       "issue": 163,
       "kind": "bug",
-      "lastMsg": "1582799698102722676",
+      "lastMsg": "1585336422246776843",
       "missing": [
         "version",
         "loader"
@@ -45,12 +45,15 @@
       "firstReplyAt": "2026-11-11T18:01:12Z",
       "closedAs": "completed",
       "closedAnnounced": true,
-      "archived": false,
+      "archived": true,
       "releaseAnnounced": "v2.4.10",
       "survey": {
         "message": "1582799698102722676",
         "version": "2.4.10",
-        "owner": "510645915175092236"
+        "owner": "510645915175092236",
+        "vote": "no-answer",
+        "at": "2026-12-23T16:41:22.951Z",
+        "done": true
       }
     }
   },
