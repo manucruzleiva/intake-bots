@@ -157,19 +157,22 @@
     "1566892887138898000": {
       "issue": 445,
       "kind": "crash",
-      "lastMsg": "1582799667744350324",
+      "lastMsg": "1585336414814478388",
       "missing": [
         "log"
       ],
       "firstReplyAt": "2026-11-04T22:28:02Z",
       "closedAs": "completed",
       "closedAnnounced": true,
-      "archived": false,
+      "archived": true,
       "releaseAnnounced": "v2.0.255",
       "survey": {
         "message": "1582799667744350324",
         "version": "2.0.255",
-        "owner": "1087744158892044368"
+        "owner": "1087744158892044368",
+        "vote": "no-answer",
+        "at": "2026-12-23T16:41:18.734Z",
+        "done": true
       }
     },
     "1570805026291720405": {
@@ -185,7 +188,7 @@
     "1570804587244556409": {
       "issue": 565,
       "kind": "bug",
-      "lastMsg": "1582799677135261839",
+      "lastMsg": "1585336409185722369",
       "firstReplyAt": "2026-11-14T16:37:17Z",
       "closedAs": "completed",
       "closedAnnounced": true,
@@ -203,22 +206,25 @@
     "1571629571726643302": {
       "issue": 615,
       "kind": "bug",
-      "lastMsg": "1582799679475945477",
+      "lastMsg": "1585336403934585005",
       "firstReplyAt": "2026-11-21T14:09:21Z",
       "closedAs": "completed",
       "closedAnnounced": true,
-      "archived": false,
+      "archived": true,
       "releaseAnnounced": "v2.0.255",
       "survey": {
         "message": "1582799679475945477",
         "version": "2.0.255",
-        "owner": "725341729225703505"
+        "owner": "725341729225703505",
+        "vote": "no-answer",
+        "at": "2026-12-23T16:41:18.882Z",
+        "done": true
       }
     },
     "1579181385988571156": {
       "issue": 738,
       "kind": "bug",
-      "lastMsg": "1582849018579386581",
+      "lastMsg": "1585336409454153810",
       "closedAs": "completed",
       "closedAnnounced": true,
       "archived": false,
