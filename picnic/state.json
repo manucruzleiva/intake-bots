@@ -6,7 +6,8 @@
     "1561045561270997052",
     "1565361168061567067",
     "1568337890876854302",
-    "1578936343181131919"
+    "1578936343181131919",
+    "1587352125283770368"
   ],
   "tracked": {
     "1547824273962573864": {
@@ -77,6 +78,12 @@
       "closedAs": "completed",
       "closedAnnounced": true,
       "archived": true
+    },
+    "1587352125283770368": {
+      "issue": 242,
+      "kind": "bug",
+      "lastMsg": "1587352125283770368",
+      "awaitingReply": true
     }
   },
   "lastRelease": "v6.0.0",
@@ -86,6 +93,6 @@
     "release": 3,
     "filed.idea": 1,
     "fixed.idea": 1,
-    "filed.bug": 2
+    "filed.bug": 3
   }
 }

@@ -63,5 +63,13 @@
     },
     "id": "207658663312228352",
     "bugCatcher": true
+  },
+  "papertigerasterikos": {
+    "count": 1,
+    "kinds": {
+      "bug": 1
+    },
+    "id": "1268434622388244576",
+    "bugCatcher": true
   }
 }
