@@ -82,12 +82,12 @@
     "1587352125283770368": {
       "issue": 242,
       "kind": "bug",
-      "lastMsg": "1587352125283770368",
+      "lastMsg": "1587352320679612439",
       "awaitingReply": true
     }
   },
   "lastRelease": "v6.0.0",
-  "repliesSince": "2026-12-24T23:52:49Z",
+  "repliesSince": "2026-12-29T06:11:27Z",
   "voice": {
     "fixed.bug": 3,
     "release": 3,
