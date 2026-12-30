@@ -83,11 +83,11 @@
       "issue": 242,
       "kind": "bug",
       "lastMsg": "1587352320679612439",
-      "awaitingReply": true
+      "firstReplyAt": "2026-12-30T12:02:35Z"
     }
   },
   "lastRelease": "v6.0.0",
-  "repliesSince": "2026-12-29T06:11:27Z",
+  "repliesSince": "2026-12-30T12:02:35Z",
   "voice": {
     "fixed.bug": 3,
     "release": 3,
