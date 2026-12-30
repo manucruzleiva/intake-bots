@@ -13,6 +13,7 @@
         "wiki": "https://manucruzleiva.github.io/mod-wiki/routes/",
         "sponsor": "https://github.com/sponsors/manucruzleiva"
       },
+      "delisted": ["modrinth"],
       "color": 5027455,
       "footer": "Safe travels on the routes! 🧭"
     }
@@ -32,6 +33,7 @@
         "wiki": "https://manucruzleiva.github.io/mod-wiki/picnic/",
         "sponsor": "https://github.com/sponsors/manucruzleiva"
       },
+      "delisted": ["modrinth"],
       "color": 16769126,
       "footer": "Thanks for picnicking with us! 🍞"
     }
@@ -50,6 +52,7 @@
         "wiki": "https://manucruzleiva.github.io/mod-wiki/cobblemon-hms/",
         "sponsor": "https://github.com/sponsors/manucruzleiva"
       },
+      "delisted": ["modrinth"],
       "color": 10233776,
       "footer": "Transform. Learn. Explore! 🧬"
     }
@@ -69,6 +72,7 @@
         "wiki": "https://manucruzleiva.github.io/mod-wiki/nuzlocke/",
         "sponsor": "https://github.com/sponsors/manucruzleiva"
       },
+      "delisted": ["modrinth"],
       "color": 3092790,
       "footer": "Requires Routes 1.2.119+. Good luck out there. 🍀"
     }
@@ -87,6 +91,7 @@
         "wiki": "https://manucruzleiva.github.io/mod-wiki/raid-icons/",
         "sponsor": "https://github.com/sponsors/manucruzleiva"
       },
+      "delisted": ["modrinth"],
       "color": 5814783,
       "footer": "Client-side - install it and play anywhere."
     }
@@ -105,6 +110,7 @@
         "wiki": "https://manucruzleiva.github.io/mod-wiki/mid-battle-exp/",
         "sponsor": "https://github.com/sponsors/manucruzleiva"
       },
+      "delisted": ["modrinth"],
       "color": 10233776,
       "footer": "Grow in the middle of the fight. ⚔️"
     }
@@ -125,7 +131,7 @@
       },
       "color": 10233776,
       "footer": "Train it yourself. 🏆",
-      "underReview": ["modrinth"]
+      "delisted": ["modrinth"]
     }
   },
   {
@@ -142,6 +148,7 @@
         "wiki": "https://manucruzleiva.github.io/mod-wiki/tree-carve/",
         "sponsor": "https://github.com/sponsors/manucruzleiva"
       },
+      "delisted": ["modrinth"],
       "color": 5814783,
       "footer": "Carve something someone else will find."
     }
@@ -159,10 +166,11 @@
       "content": "# ⚔️✨ Cobblemon Action Combat v{version} is here! ✨",
       "links": {
         "modrinth": "https://modrinth.com/mod/wRonREVN",
+        "curseforge": "https://www.curseforge.com/projects/1709380",
         "wiki": "https://manucruzleiva.github.io/mod-wiki/action-combat/",
         "sponsor": "https://github.com/sponsors/manucruzleiva"
       },
-      "underReview": ["modrinth"],
+      "delisted": ["modrinth"],
       "color": 10233776,
       "footer": "Grow in the middle of the fight. ⚔️"
     }
@@ -186,9 +194,7 @@
       },
       "color": 16361509,
       "footer": "See you at the gym! 🏅",
-      "underReview": [
-        "modrinth"
-      ]
+      "delisted": ["modrinth"]
     }
   },
   {
@@ -210,9 +216,7 @@
       },
       "color": 35195,
       "footer": "Happy trading! 🤝",
-      "underReview": [
-        "modrinth"
-      ]
+      "delisted": ["modrinth"]
     }
   },
   {
@@ -233,9 +237,7 @@
       },
       "color": 9315498,
       "footer": "Beat it, then catch it. 💫",
-      "underReview": [
-        "modrinth"
-      ]
+      "delisted": ["modrinth"]
     }
   },
   {
@@ -256,9 +258,7 @@
       },
       "color": 9268835,
       "footer": "Pack light, pack smart! 🎒",
-      "underReview": [
-        "modrinth"
-      ]
+      "delisted": ["modrinth"]
     }
   },
   {
@@ -277,9 +277,7 @@
       },
       "color": 15022389,
       "footer": "Your Pokémon journey starts here! 📦",
-      "underReview": [
-        "modrinth"
-      ]
+      "delisted": ["modrinth"]
     }
   },
   {
